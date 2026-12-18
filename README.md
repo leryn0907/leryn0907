@@ -144,5 +144,5 @@
 
 <hr>
 
-<img width="40%" align="left" src="https://github-readme-stats.vercel.app/api?username=leryn1122&include_all_commits=true&role=OWNER,ORGANIZATION_MEMBER&count_private=true&show_icons=true&theme=dracula" />
-<img width="56%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=leryn1122&include_all_commits=true&role=OWNER,ORGANIZATION_MEMBER&count_private=true&show_icons=true&theme=dracula" />
+<img width="40%" align="left" src="https://github-readme-stats.vercel.app/api?username=leryn0907&include_all_commits=true&role=OWNER,ORGANIZATION_MEMBER&count_private=true&show_icons=true&theme=dracula" />
+<img width="56%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=leryn0907&include_all_commits=true&role=OWNER,ORGANIZATION_MEMBER&count_private=true&show_icons=true&theme=dracula" />
